@@ -1,3 +1,5 @@
+### Toast-Swift
+
 Copyright (c) 2015-2017 Charles Scalesse.
 
 Permission is hereby granted, free of charge, to any person obtaining a
@@ -20,6 +22,8 @@ TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
 SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 -------------------------------------------------------------------------
+
+### OverlayViewController
 
 The MIT License (MIT)
 
@@ -45,6 +49,7 @@ THE SOFTWARE.
 
 -------------------------------------------------------------------------
 
+### NXDrawKit
 
 The MIT License (MIT)
 
@@ -69,6 +74,8 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 -------------------------------------------------------------------------
+
+### CropPickerController
 
 Copyright (c) 2018 pikachu987 <pikachu77769@gmail.com>
 
